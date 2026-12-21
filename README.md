@@ -15,12 +15,12 @@
 
 ## Hakkımda
 
-**Hatay Mustafa Kemal Üniversitesi** Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim; eğitimime özel öğrenci statüsüyle **Gazi Üniversitesi**'nde de devam ediyorum. İşin hem yönetim hem de altyapı tarafıyla ilgileniyorum: bir sistemi kurmak kadar, onu izlenebilir, yedekli ve sürdürülebilir kılmak da beni heyecanlandırıyor.
+**Hatay Mustafa Kemal Üniversitesi** Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim. Üniversite hayatım boyunca üç yıl özel öğrencilik yaptım: iki yıl **Dokuz Eylül Üniversitesi**'nde, bir yıl **Gazi Üniversitesi**'nde. İşin hem yönetim hem de altyapı tarafıyla ilgileniyorum: bir sistemi kurmak kadar, onu izlenebilir, yedekli ve sürdürülebilir kılmak da beni heyecanlandırıyor.
 
 | | |
 |:--|:--|
-| 🐧 **Sistem yönetimi** | Özgür Yazılım Kampı'nda *Linux Sistem Yönetimi 1. Düzey* eğitimini tamamladım. Gazi Üniversitesi Bilgi İşlem Daire Başkanlığı'nda kısmi zamanlı çalışıyorum. |
-| 🏢 **Staj** | Profelis Bilişim'de Linux sistem yönetimi stajımı tamamladım: izleme, yüksek erişilebilirlik, ağ ve DNS. Çalışmalarımı [raporlar](https://github.com/Nureroz/staj-raporlari) olarak belgeledim. |
+| 🐧 **Sistem yönetimi** | Özgür Yazılım Kampı'nda *Linux Sistem Yönetimi 1. Düzey* eğitimini tamamladım. Şu anda **Hatay Mustafa Kemal Üniversitesi Bilgi İşlem**'de kısmi zamanlı çalışıyorum. Daha önce Gazi Üniversitesi Bilgi İşlem Daire Başkanlığı'nda 6 ay kısmi zamanlı çalıştım. |
+| 🏢 **Staj** | Profelis Bilişim'de 6 aylık Linux sistem yönetimi stajımı tamamladım: izleme, yüksek erişilebilirlik, ağ ve DNS. Çalışmalarımı [raporlar](https://github.com/Nureroz/staj-raporlari) olarak belgeledim. |
 | 🤝 **Topluluk** | Hatay Mustafa Kemal Üniversitesi'nde **Özgür Yazılım Topluluğu**'nu kuruyorum ve topluluğun başkanı olacağım. 3. sınıfta HSDGazi (Huawei Student Developers) yönetim ve teknik ekibinde de yer aldım. |
 | 🌱 **IoT** | 2. sınıftayken bir arkadaşımla birlikte Raspberry Pi tabanlı bir akıllı sulama sistemi geliştirdik. |
 | 🎓 **Eğitim kültürü** | 42 Türkiye *Piscine* sürecinden geçtim. |
@@ -56,7 +56,7 @@
 
 ## Teknik dışında
 
-İş dışında suyun üzerindeyim: Afyon'da lisanslı **wakeboard**  sporcusuyum. kaykay, sörf ve bisikletle ilgileniyorum. Dengede kalmayı hem board üzerinde hem de sistemler üzerinde seviyorum. 🏄‍♀️
+İş dışında suyun üzerindeyim: Afyon'da lisanslı **wakeboard** sporcusuyum. Kaykay, sörf ve bisikletle ilgileniyorum. Dengede kalmayı hem board üzerinde hem de sistemler üzerinde seviyorum. 🏄‍♀️
 
 <br>
 
