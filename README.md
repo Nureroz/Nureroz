@@ -1,46 +1,65 @@
-# Merhaba, Ben ELİF NUR ERÖZ 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Elif Nur Eröz — Yönetim Bilişim Sistemleri, Linux ve Sistem Yönetimi" width="100%">
+</p>
 
-### 🚀 Yönetim Bilişim Sistemleri Öğrencisi | Linux & Sistem Yönetimi Meraklısı
+<p align="center">
+  <a href="https://linkedin.com/in/elifnureroz/"><img src="https://img.shields.io/badge/LinkedIn-elifnureroz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:nureroz@icloud.com"><img src="https://img.shields.io/badge/E--posta-nureroz%40icloud.com-0F172A?style=for-the-badge&logo=icloud&logoColor=white" alt="E-posta"></a>
+</p>
 
-Şu anda **Hatay Mustafa Kemal Üniversitesi** YBS 3. sınıf öğrencisiyim ve eğitimime özel öğrenci statüsüyle **Gazi Üniversitesi**'nde devam ediyorum. Teknolojinin mutfağında olmayı, sistemlerin nasıl çalıştığını anlamayı ve açık kaynak dünyasına katkı sağlamayı seviyorum.
+<p align="center">
+  Teknolojinin mutfağında olmayı, sistemlerin <b>nasıl</b> ve <b>neden</b> öyle çalıştığını anlamayı ve açık kaynak dünyasına katkı sağlamayı seviyorum.
+</p>
 
----
+<br>
 
-## 🛠️ Nelerle Uğraşıyorum?
+## Hakkımda
 
-* **Sistem Yönetimi:** Linux dünyasına tutkuluyum. Özgür Yazılım Kampı'nda "Linux Sistem Yönetimi 1. Düzey" eğitimini tamamladım. Şu anda **Gazi Üniversitesi Bilgi İşlem Daire Başkanlığı** bünyesinde kısmi zamanlı çalışarak teorik bilgilerimi pratiğe döküyorum.
-* **Topluluk & Liderlik:** **HSDGazi (Huawei Student Developers)** bünyesinde yönetim ve teknik ekipte yer alarak ekosistemi büyütmeye çalışıyorum.
-* **Geliştirme:** PHP ve MySQL ile veritabanı yönetimi üzerine çalışmalar yaptım. Geçmişte Raspberry Pi tabanlı akıllı sulama sistemleri gibi IoT projelerinde yer aldım.
-* **Eğitim:** 42 Türkiye "Piscine" sürecinden geçerek yoğun tempolu öğrenme kültürünü deneyimledim.
+**Hatay Mustafa Kemal Üniversitesi** Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim; eğitimime özel öğrenci statüsüyle **Gazi Üniversitesi**'nde de devam ediyorum. İşin hem yönetim hem de altyapı tarafıyla ilgileniyorum: bir sistemi kurmak kadar, onu izlenebilir, yedekli ve sürdürülebilir kılmak da beni heyecanlandırıyor.
 
----
+| | |
+|:--|:--|
+| 🐧 **Sistem yönetimi** | Özgür Yazılım Kampı'nda *Linux Sistem Yönetimi 1. Düzey* eğitimini tamamladım. Gazi Üniversitesi Bilgi İşlem Daire Başkanlığı'nda kısmi zamanlı çalışıyorum. |
+| 🏢 **Staj** | Profelis Bilişim'de Linux sistem yönetimi stajımı tamamladım: izleme, yüksek erişilebilirlik, ağ ve DNS. Çalışmalarımı [raporlar](https://github.com/Nureroz/staj-raporlari) olarak belgeledim. |
+| 🤝 **Topluluk** | Hatay Mustafa Kemal Üniversitesi'nde **Özgür Yazılım Topluluğu**'nu kuruyorum ve topluluğun başkanı olacağım. HSDGazi (Huawei Student Developers) yönetim ve teknik ekibinde de yer alıyorum. |
+| 🌱 **IoT** | 2. sınıftayken bir arkadaşımla birlikte Raspberry Pi tabanlı bir akıllı sulama sistemi geliştirdik. |
+| 🎓 **Eğitim kültürü** | 42 Türkiye *Piscine* sürecinden geçtim. |
 
-## 💻 Teknoloji Çantası
+<br>
 
-| Alan | Araçlar & Teknolojiler |
-| :--- | :--- |
-| **İşletim Sistemleri** | Linux (Debian, Ubuntu)
-| **Programlama & Scripting** | Python , C# , C |
-| **Veritabanı** | MySQL,MSSQL, POSTGRE SQL Sorgu Optimizasyonu |
+## Öne çıkan çalışmalar
 
+| Proje | Ne yapar | Teknoloji |
+|:--|:--|:--|
+| 📚 **[staj-raporlari](https://github.com/Nureroz/staj-raporlari)** | Zabbix, PostgreSQL + Patroni yüksek erişilebilirlik, LVM, BIND9, dual-boot ve sanal ağ yönlendirme: adım adım, ekran görüntüleriyle 8 teknik rapor. | `Linux` `Zabbix` `Patroni` `etcd` `LVM` `BIND9` |
+| 🧭 **[cloud_provider_dss](https://github.com/Nureroz/cloud_provider_dss)** | AWS, Azure ve GCP arasından işletmenin önceliklerine en uygun bulut sağlayıcıyı seçen karar destek sistemi. | `Python` `Streamlit` `AHP` `TOPSIS` |
+| 💊 **[ilac-takip](https://github.com/Nureroz/ilac-takip)** | Günlük ilaç hatırlatma ve doz takibi uygulaması. Apple Sağlık'taki *Medications* ekranından ilhamla, sıfırdan. | `Flutter` `Dart` `iOS` |
+| 🏫 **[DershaneyonetimSistemi](https://github.com/Nureroz/DershaneyonetimSistemi)** | Rol ve sayfa bazlı yetkilendirmeli dershane yönetim paneli: öğrenci, öğretmen, branş ve ödeme takibi. | `ASP.NET Core MVC` `EF Core` `SQL Server` |
 
----
+<br>
 
-## 🌟 Projeler & Deneyimler
+## Teknoloji çantası
 
-* **Akıllı Sulama Sistemi:** Raspberry Pi kullanarak geliştirilen gömülü sistem projesi.
-* **Linux Sistem Yönetimi:** Sunucu yapılandırması ve otomasyon süreçleri üzerine çalışmalar.
-* **Staj:** Şu anda **Profelis** bünyesinde Linux ve açık kaynak teknolojileri üzerine stajyer olarak kendimi geliştiriyorum.
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,python,cs,dotnet,c,flutter,dart,php,postgres,mysql,git,github,raspberrypi&perline=8" alt="Teknolojiler">
+</p>
 
----
+| Alan | Araçlar |
+|:--|:--|
+| **İşletim sistemleri & ağ** | Linux (Debian, Ubuntu, Xubuntu), sanal ağ ve yönlendirme, dual-boot |
+| **Altyapı & izleme** | Zabbix, Nginx, LVM, BIND9 (DNS) |
+| **Yüksek erişilebilirlik** | PostgreSQL, Patroni, etcd |
+| **Programlama** | Python, C#, C, Dart, PHP |
+| **Veritabanı** | PostgreSQL, MySQL, MSSQL |
 
-## 🏄 Teknik Dışında Ben
+<br>
 
-İş dışında suyun üzerindeyim! **Afyon'da gönüllü wakeboard (su kayağı) eğitmenliği** yapıyorum. Dengede kalmayı hem board üzerinde hem de sistemler üzerinde seviyorum.
+## Teknik dışında
 
----
+İş dışında suyun üzerindeyim: Afyon'da gönüllü **wakeboard** eğitmenliği yapıyorum. Dengede kalmayı hem board üzerinde hem de sistemler üzerinde seviyorum. 🏄‍♀️
 
-## 📫 Bana Ulaşın
+<br>
 
-* **LinkedIn:** linkedin.com/in/elifnureroz/
-* **E-posta:** nureroz@icloud.com
+<p align="center">
+  <sub>Bir şeyi kurmak ilk adım; <b>izlemek, yedeklemek ve anlatmak</b> asıl iş.</sub>
+</p>
