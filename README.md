@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/elifnureroz/"><img src="https://img.shields.io/badge/LinkedIn-elifnureroz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/nureroz/"><img src="https://img.shields.io/badge/LinkedIn-nureroz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nureroz@icloud.com"><img src="https://img.shields.io/badge/E--posta-nureroz%40icloud.com-0F172A?style=for-the-badge&logo=icloud&logoColor=white" alt="E-posta"></a>
 </p>
 
@@ -23,6 +23,7 @@
 | 🏢 **Staj** | Profelis Bilişim'de 6 aylık Linux sistem yönetimi stajımı tamamladım: izleme, yüksek erişilebilirlik, ağ ve DNS. Çalışmalarımı [raporlar](https://github.com/Nureroz/staj-raporlari) olarak belgeledim. |
 | 🤝 **Topluluk** | Hatay Mustafa Kemal Üniversitesi'nde **Özgür Yazılım Topluluğu**'nu kuruyorum ve topluluğun başkanı olacağım. 3. sınıfta HSDGazi (Huawei Student Developers) yönetim ve teknik ekibinde de yer aldım. |
 | 🌱 **IoT** | 2. sınıftayken bir arkadaşımla birlikte Raspberry Pi tabanlı bir akıllı sulama sistemi geliştirdik. |
+| 🏕️ **Özgür yazılım kampları** | 2025 yazından beri özgür yazılım kamplarına katılıyorum. Yaz ve kış dönemlerinde hocalarımız için organizasyonlar düzenliyorum. |
 | 🎓 **Eğitim kültürü** | 42 Türkiye *Piscine* sürecinden geçtim. |
 
 <br>
