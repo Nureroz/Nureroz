@@ -56,7 +56,7 @@
 
 ## Teknik dışında
 
-İş dışında suyun üzerindeyim: Afyon'da gönüllü **wakeboard** eğitmenliği yapıyorum. Dengede kalmayı hem board üzerinde hem de sistemler üzerinde seviyorum. 🏄‍♀️
+İş dışında suyun üzerindeyim: Afyon'da lisanslı **wakeboard**  sporcusuyum. kaykay, sörf ve bisikletle ilgileniyorum. Dengede kalmayı hem board üzerinde hem de sistemler üzerinde seviyorum. 🏄‍♀️
 
 <br>
 
