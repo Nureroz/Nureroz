@@ -21,7 +21,7 @@
 |:--|:--|
 | 🐧 **Sistem yönetimi** | Özgür Yazılım Kampı'nda *Linux Sistem Yönetimi 1. Düzey* eğitimini tamamladım. Gazi Üniversitesi Bilgi İşlem Daire Başkanlığı'nda kısmi zamanlı çalışıyorum. |
 | 🏢 **Staj** | Profelis Bilişim'de Linux sistem yönetimi stajımı tamamladım: izleme, yüksek erişilebilirlik, ağ ve DNS. Çalışmalarımı [raporlar](https://github.com/Nureroz/staj-raporlari) olarak belgeledim. |
-| 🤝 **Topluluk** | Hatay Mustafa Kemal Üniversitesi'nde **Özgür Yazılım Topluluğu**'nu kuruyorum ve topluluğun başkanı olacağım. HSDGazi (Huawei Student Developers) yönetim ve teknik ekibinde de yer alıyorum. |
+| 🤝 **Topluluk** | Hatay Mustafa Kemal Üniversitesi'nde **Özgür Yazılım Topluluğu**'nu kuruyorum ve topluluğun başkanı olacağım. 3. sınıfta HSDGazi (Huawei Student Developers) yönetim ve teknik ekibinde de yer aldım. |
 | 🌱 **IoT** | 2. sınıftayken bir arkadaşımla birlikte Raspberry Pi tabanlı bir akıllı sulama sistemi geliştirdik. |
 | 🎓 **Eğitim kültürü** | 42 Türkiye *Piscine* sürecinden geçtim. |
 
